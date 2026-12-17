@@ -1,0 +1,9 @@
+{
+  "name": "kelompok04/kelola-kost",
+  "description": "Website Kelola Kost 2025C",
+  "require": {"php": ">=8.1", "ext-pdo_mysql": "*", "ext-fileinfo": "*"},
+  "autoload": {
+    "psr-4": {"Kost\\": "app/models/"},
+    "files": ["app/db.php", "app/helpers.php"]
+  }
+}
